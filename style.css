@@ -1,0 +1,397 @@
+/* Algemene opmaak */
+body {
+    margin: 0;
+    font-family: georgia, serif;
+    background-color: #244b35;
+    color: #244b35; 
+    line-height: 1.6;
+}
+
+/* bovenkant indeling */
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    /* display: none; */
+}
+
+/* bovenkant tekstkleur */
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+/* bovenkant tekst activate tekstkleur */
+nav a:hover,
+nav a.active{
+    color: #a8dfb5;
+}
+
+/* Y uiterlijk */
+nav .logo {
+    background-color: #a8dfb5;
+    color: #183525;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 5px 13px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+/* Witte achtergrond */
+main {
+    max-width: 1200px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 30px;
+    box-sizing: border-box;
+    background-color: #f7faf7;
+    border-radius: 14px;
+}
+
+/* onderste Koptekst */ 
+h1 {
+    font-size: 38px;
+    line-height: 1.2;
+}
+
+/* bovenste koptekst */
+.label {
+    color: #38784b;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Indeling foto/teksten algemeen */
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 25px;
+}
+
+/* Foto grootte algemeen */
+.intro img {
+    width: 58%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* ruimte tussen bepaalde teksten */
+.projecten {
+    padding: 20px 0;
+}
+
+/* ruimte tussen onderste foto's en tekst */
+.subtitel {
+    color: #647267;
+    margin-bottom: 25px;
+}
+
+/* onderste foto's indeling*/
+.kaarten {
+    display: flex;
+    gap: 22px; 
+}
+
+/* uiterlijk projectkaart website */ 
+.kaart {
+    flex: 1;
+    min-width: 0;
+    background-color: white;
+    border: 1px solid #dce6dd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+/* wordt groter als je met je muis erover heen gaat */
+.kaart:hover {
+    transform: scale(1.05);
+}
+
+
+/* projecten foto grootte */
+.kaart img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+ /* tekst indeling projecten */ 
+.kaart-tekst {
+    padding: 18px;
+}
+
+/* projectkaarten veranderen beetje */
+.kaart h3 {
+    margin-top: 0;
+}
+
+/* tekstkleur doorverwijsknop */
+.kaart a {
+    color: #38784b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* streep als je met muis erover heen gaat onderste foto */
+.kaart a:hover {
+    text-decoration: underline;
+}
+
+/* Projectentabel maakt ruimte */
+.tabel-sectie {
+    margin-top: 30px;
+    overflow-x: auto;
+}
+
+/* projectentabel wordt kleiner */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+/* tekst decoratie projectentabel */
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #dce6dd;
+}
+
+/* bovenste balk projectentabel kleur */
+th {
+    background-color: #244b35;
+    color: white;
+}
+
+/* Contactformulier grootte */
+.contact-pagina {
+    max-width: 900px;
+    padding: 35px;
+}
+
+/* invulbalkjes hoogte */ 
+.contact-intro {
+    margin-bottom: 30px;
+}
+
+/* ruimte tussen contact en bovenste tekst */
+.contact-intro h1 {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+/* tekstkleur heb je een vraag */
+.contact-intro > p:last-child {
+    color: #085011;
+}
+
+/* dichtheid op elkaar invulbalk */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* invulbalk wordt dunner */
+.form-groep {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* tekstdikte invulbalk */
+.form-groep label {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* balkjes invulformulier */
+.form-groep input,
+.form-groep textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #24352a;
+    background-color: white;
+    border: 1px solid #cbd8cd;
+    border-radius: 7px;
+}
+
+/* groene rand invoerveld */
+.form-groep input:focus,
+.form-groep textarea:focus {
+    outline: 2px solid #38784b;
+}
+
+/* berichtbalk inhoud grootte */
+.form-groep textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+/* voorbeeldtekst invoerbalk kleur */
+.form-groep input::placeholder,
+.form-groep textarea::placeholder {
+    color: #032f02;
+}
+
+/* verstuurknop uiterlijk */
+.contact-form button {
+    align-self: flex-start;
+    padding: 13px 22px;
+    background-color: #38784b;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* verstuurknop krijgt donkere aanraken */
+.contact-form button:hover {
+    background-color: #244b35;
+}
+
+body.dark-mode {
+  background-color: #1900ff;
+  color: rgb(38, 0, 255);
+}
+
+/* Footer onderkant copyright */
+footer {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: 14px;
+} 
+
+/* thema knopje */
+/* Thema-knop dezelfde stijl als navigatie */
+#thema-knop {
+    background: none;
+    border: none;
+    color: white;
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
+    padding: 0;
+}
+
+/* Kleur veranderen bij hover */
+#thema-knop:hover {
+    color: #a8dfb5;
+}
+
+
+/* Mobiele schermen */
+@media (max-width: 700px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .intro {
+        flex-direction: column;
+    }
+
+    .intro img {
+        width: 100%;
+        height: 280px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .kaarten {
+        flex-direction: column;
+    }
+
+    .contact-pagina {
+        padding: 25px 20px;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    } 
+
+}
+
+
+#countdown {
+    position: relative;
+    top: 10px;
+    left: 15px;
+    color: #80cc92;
+    font-size: 20px;
+}
+
+#timer {
+    display: block;
+    font-size: 16px;
+    color: #80c08f;
+} 
+
+
+/* Hamburger standaard verbergen */
+#hamburgerButton {
+    display: none;
+}
+
+/* Alleen op telefoons */
+@media screen and (max-width: 768px) {
+
+    #hamburgerButton {
+        display: block;
+        position: absolute;
+        right: 25px;
+        top: 20px;
+        font-size: 30px;
+        background: none;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    #navigation-menus {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #navigation-menus.active {
+        display: none;
+    }
+}
+
+#main-title-in-the-middle{
+    font-size: 80%;
+    font-weight: bold;
+}
