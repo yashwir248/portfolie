@@ -394,4 +394,57 @@ footer {
 #main-title-in-the-middle{
     font-size: 80%;
     font-weight: bold;
+} 
+
+#begroeting {
+    position: absolute;
+    top: 85px;
+    right: 50px;
+    color: #a8dfb5;
+    font-size: 22px;
+    font-weight: bold;
+    z-index: 10;
+} 
+
+
+/* Kleuren aanpassen bij dark mode */
+body.dark-mode #countdown {
+    color: #a8c8ff;
+}
+
+body.dark-mode #timer {
+    color: #a8c8ff;
+}
+
+body.dark-mode #begroeting {
+    color: #a8c8ff;
+}
+
+body.dark-mode nav  .logo {
+    background-color: #a8c8ff;
+    color: #1900ff;
+} 
+
+
+/* Projectkaarten blauw maken in dark mode */
+body.dark-mode .kaart h3 {
+    color: #1900ff;
+}
+
+body.dark-mode .kaart p {
+    color: #1900ff;
+}
+
+body.dark-mode .kaart a {
+    color: #1900ff;
+}
+
+body.dark-mode .kaart a:hover {
+    color: #a8c8ff;
+} 
+
+
+/* navigatiebalk in dark mode */
+body.dark-mode nav a.active {
+    color:  #a8c8ff;
 }
