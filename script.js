@@ -92,9 +92,9 @@ function toonBegroeting(){
     else if (uur >= 18 && uur < 24) {
         begroeting.textContent = "Goedenavond!";
     }
-    else {
-        begroeting.textContent = "Goedenacht!";
-    }
+    else if (uur >= 0 && uur < 6) {
+    begroeting.textContent = "Goedenacht!";
+}
 
     console.log(begroeting.textContent);
 } 
