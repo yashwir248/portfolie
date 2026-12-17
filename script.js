@@ -1,5 +1,5 @@
-// alert('welkom op mijn portfolio');
-// console.log('hello op console'); 
+alert('Welkom op mijn portfolio!');
+console.log('hello op console'); 
 
 function acceptCookies(){
   
@@ -7,7 +7,7 @@ function acceptCookies(){
   
   knop.addEventListener("click", function () {
     console.log("Er is geklikt");
-    alert('cookie geaccepteerd');
+    alert('Cookie Geaccepteerd');
     const melding = document.getElementById("cookie-melding");
     
 
@@ -76,6 +76,29 @@ function toonHamburger(){
 }
 
 
+function toonBegroeting(){
+
+    const begroeting = document.getElementById("begroeting");
+
+    const nu = new Date();
+    const uur = nu.getHours();
+
+    if (uur >= 6 && uur < 12) {
+        begroeting.textContent = "Goedemorgen!";
+    }
+    else if (uur >= 12 && uur < 18) {
+        begroeting.textContent = "Goedemiddag!";
+    }
+    else if (uur >= 18 && uur < 24) {
+        begroeting.textContent = "Goedenavond!";
+    }
+    else {
+        begroeting.textContent = "Goedenacht!";
+    }
+
+    console.log(begroeting.textContent);
+} 
+
 
 acceptCookies();
 
@@ -83,4 +106,8 @@ veranderThema();
 
 toonCountdown();
 
-toonHamburger();
+toonHamburger();  
+
+toonBegroeting();
+
+
